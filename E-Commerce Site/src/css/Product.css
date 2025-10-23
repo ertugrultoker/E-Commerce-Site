@@ -1,0 +1,39 @@
+.image {
+    width: 150px;
+    height: 180px;
+}
+
+.card {
+    width: 180px;
+    height: 400px;
+    box-shadow: 1px 2px 3px lightgray;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 5px;
+    margin-top: 30px;
+}
+
+.card:hover {
+    box-shadow: 1px 2px 3px rgb(81, 80, 80);
+    transition: all 0.3s;
+    /*renk geçiş süresi*/
+    cursor: pointer;
+}
+
+.detail-button {
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.detail-button:hover {
+    background-color: rgb(163, 159, 159);
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.detail-sepet:hover {
+    background-color: rgb(163, 159, 159);
+    cursor: pointer;
+    transition: all 0.3s;
+}
